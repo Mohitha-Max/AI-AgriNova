@@ -1,0 +1,11 @@
+.env
+*.db
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+dist/
+models/
+.idea/
+.vscode/
